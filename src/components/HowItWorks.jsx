@@ -108,7 +108,7 @@ export function HowItWorks() {
             One Connected View of the Patient Journey.
           </h2>
           <p className="mt-4 text-lg leading-relaxed text-[#718096]">
-            CareBridge brings patient follow-ups, care coordination, and relevant health
+            Clinivana brings patient follow-ups, care coordination, and relevant health
             information into one organized, continuous workflow.
           </p>
         </div>
@@ -216,7 +216,7 @@ export function HowItWorks() {
                 Continuous Care Infrastructure
               </span>
               <h4 className="mt-2 font-display text-xl font-bold text-[#10243A] sm:text-2xl">
-                Ready to see CareBridge configured for your clinical team?
+                Ready to see Clinivana configured for your clinical team?
               </h4>
               <p className="mt-1.5 text-sm text-[#718096]">
                 Explore how structured follow-ups improve patient outcomes while saving coordinator time.

@@ -31,7 +31,7 @@ const TEAM_MEMBERS = [
     badge: 'Distributed Systems · WhatsApp API',
     badgeIcon: Cpu,
     image: `${import.meta.env.BASE_URL}images/team-ibrahim-danjuma.jpg`,
-    bio: 'Experienced infrastructure architect in fintech and digital health, leading CareBridge’s resilient, low-bandwidth WhatsApp & SMS clinical orchestration pipelines.',
+    bio: 'Experienced infrastructure architect in fintech and digital health, leading Clinivana’s resilient, low-bandwidth WhatsApp & SMS clinical orchestration pipelines.',
     focus: ['Low-Bandwidth Infra', 'WhatsApp Pipelines', 'Data Security'],
   },
   {
@@ -110,7 +110,7 @@ export function TeamSection() {
                       />
                       <img
                         src={member.image}
-                        alt={`${member.name}, ${member.role} at CareBridge`}
+                        alt={`${member.name}, ${member.role} at Clinivana`}
                         width={512}
                         height={512}
                         loading="lazy"

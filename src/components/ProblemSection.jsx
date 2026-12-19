@@ -234,7 +234,7 @@ export function ProblemSection() {
               href="#how-it-works"
               className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-white border border-[#182B40]/12 px-4 py-2.5 text-sm font-semibold text-[#10243A] shadow-2xs transition-colors hover:border-[#3978E8] hover:text-[#3978E8]"
             >
-              <span>See How CareBridge Works</span>
+              <span>See How Clinivana Works</span>
               <ArrowRight className="h-4 w-4" />
             </a>
           </div>

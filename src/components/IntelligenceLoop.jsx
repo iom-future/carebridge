@@ -62,7 +62,7 @@ export function IntelligenceLoop() {
             Every Patient Interaction Should Move Care Forward.
           </h2>
           <p className="mt-4 text-lg leading-relaxed text-[#718096]">
-            CareBridge is designed around an ongoing cycle of patient information, follow-up
+            Clinivana is designed around an ongoing cycle of patient information, follow-up
             coordination, professional review, and verified outcomes.
           </p>
         </div>
@@ -129,7 +129,7 @@ export function IntelligenceLoop() {
                 />
               </svg>
 
-              {/* Central CareBridge Symbol Hub */}
+              {/* Central Clinivana Symbol Hub */}
               <div className="relative z-10 flex h-22 w-22 sm:h-28 sm:w-28 lg:h-32 lg:w-32 flex-col items-center justify-center rounded-full border-2 sm:border-4 border-white bg-[#10243A] text-white shadow-xl shadow-[#10243A]/20">
                 <svg
                   viewBox="0 0 36 36"
@@ -139,21 +139,22 @@ export function IntelligenceLoop() {
                   aria-hidden="true"
                 >
                   <path
-                    d="M8.5 20.5C8.5 14.701 13.201 10 19 10C22.4 10 25.42 11.62 27.34 14.12"
+                    d="M24 10.6A9.5 9.5 0 1 0 24 25.4"
                     stroke="#3978E8"
-                    strokeWidth="2.8"
+                    strokeWidth="3"
                     strokeLinecap="round"
                   />
                   <path
-                    d="M27.5 15.5C27.5 21.299 22.799 26 17 26C13.6 26 10.58 24.38 8.66 21.88"
+                    d="M15.2 16L19.8 22L26.8 14.2"
                     stroke="#55C9B5"
                     strokeWidth="2.8"
                     strokeLinecap="round"
+                    strokeLinejoin="round"
                   />
-                  <circle cx="18" cy="18" r="2.8" fill="#FFFFFF" />
+                  <circle cx="20.2" cy="14" r="2.2" fill="#FFFFFF" />
                 </svg>
                 <span className="mt-1 font-display text-[9.5px] sm:text-[11px] font-bold tracking-wider uppercase text-[#55C9B5]">
-                  CareBridge
+                  Clinivana
                 </span>
                 <span className="hidden sm:inline text-[8.5px] lg:text-[9px] text-white/70">
                   Continuous Loop

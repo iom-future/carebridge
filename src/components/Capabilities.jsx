@@ -20,7 +20,7 @@ export function Capabilities() {
         {/* Section Header */}
         <div className="mx-auto max-w-3xl text-center">
           <span className="inline-flex items-center gap-2 rounded-full bg-[#F5F8FB] border border-[#182B40]/10 px-3.5 py-1 text-xs font-bold tracking-wider text-[#3978E8] uppercase">
-            THE CAREBRIDGE PLATFORM
+            THE CLINIVANA PLATFORM
           </span>
           <h2 className="mt-4 font-display text-3xl font-extrabold tracking-tight text-[#10243A] sm:text-4xl lg:text-[2.6rem] lg:leading-[1.15]">
             Everything Needed to Keep Care Moving.
@@ -167,7 +167,7 @@ export function Capabilities() {
                     Flagged for Authorized Clinician Review
                   </span>
                   <p className="mt-1 text-xs leading-relaxed text-[#718096]">
-                    CareBridge never presents an AI-generated warning as a confirmed diagnosis.
+                    Clinivana never presents an AI-generated warning as a confirmed diagnosis.
                     All alerts route to qualified personnel.
                   </p>
                 </div>

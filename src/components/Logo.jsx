@@ -3,7 +3,7 @@ export function Logo({ variant = 'dark', className = '' }) {
 
   return (
     <div className={`inline-flex items-center gap-3 select-none ${className}`}>
-      {/* Minimal symbol communicating connection, continuity, and healthcare */}
+      {/* Minimal Clinivana emblem communicating clinical continuity and vitality */}
       <div
         className={`relative flex h-10 w-10 items-center justify-center rounded-xl transition-transform duration-300 group-hover:scale-[1.03] ${
           isLight
@@ -18,22 +18,23 @@ export function Logo({ variant = 'dark', className = '' }) {
           className="h-6 w-6"
           xmlns="http://www.w3.org/2000/svg"
         >
-          {/* Upper Care Arc (Healthcare Blue) */}
+          {/* Clinical Continuity "C" Arc (Healthcare Blue) */}
           <path
-            d="M8.5 20.5C8.5 14.701 13.201 10 19 10C22.4 10 25.42 11.62 27.34 14.12"
+            d="M24 10.6A9.5 9.5 0 1 0 24 25.4"
             stroke="#3978E8"
-            strokeWidth="2.8"
+            strokeWidth="3"
             strokeLinecap="round"
           />
-          {/* Lower Continuity Arc (Soft Teal) */}
+          {/* Vitality "V" Check-Pulse (Soft Teal) */}
           <path
-            d="M27.5 15.5C27.5 21.299 22.799 26 17 26C13.6 26 10.58 24.38 8.66 21.88"
+            d="M15.2 16L19.8 22L26.8 14.2"
             stroke="#55C9B5"
             strokeWidth="2.8"
             strokeLinecap="round"
+            strokeLinejoin="round"
           />
-          {/* Bridge Connection Node */}
-          <circle cx="18" cy="18" r="2.6" fill="#FFFFFF" />
+          {/* Patient-Centered Care Node */}
+          <circle cx="20.2" cy="14" r="2.1" fill="#FFFFFF" />
         </svg>
       </div>
 
@@ -43,7 +44,7 @@ export function Logo({ variant = 'dark', className = '' }) {
             isLight ? 'text-white' : 'text-[#10243A]'
           }`}
         >
-          Care<span className="text-[#3978E8]">Bridge</span>
+          Clini<span className="text-[#3978E8]">vana</span>
         </span>
       </div>
     </div>

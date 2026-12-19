@@ -3,22 +3,22 @@ import { ChevronDown, HelpCircle } from 'lucide-react'
 
 const FAQ_ITEMS = [
   {
-    question: 'What is CareBridge?',
+    question: 'What is Clinivana?',
     answer:
-      'CareBridge is an AI-assisted healthcare coordination platform designed to help providers organize patient follow-ups, coordinate care activities, and maintain better visibility into the patient journey.',
+      'Clinivana is an AI-assisted healthcare coordination platform designed to help providers organize patient follow-ups, coordinate care activities, and maintain better visibility into the patient journey.',
   },
   {
-    question: 'Does CareBridge diagnose patients?',
+    question: 'Does Clinivana diagnose patients?',
     answer:
-      'No. CareBridge is designed to support coordination and professional review. It is not a replacement for medical diagnosis or clinical judgment.',
+      'No. Clinivana is designed to support coordination and professional review. It is not a replacement for medical diagnosis or clinical judgment.',
   },
   {
-    question: 'Who can use CareBridge?',
+    question: 'Who can use Clinivana?',
     answer:
       'The initial platform is intended for healthcare organizations, including clinics, hospitals, primary healthcare centres, and community health programmes.',
   },
   {
-    question: 'Does CareBridge replace existing hospital systems?',
+    question: 'Does Clinivana replace existing hospital systems?',
     answer:
       "The initial goal is to complement existing workflows and systems where possible. Integration options would depend on the participating organization's infrastructure.",
   },
@@ -58,7 +58,7 @@ export function FaqSection() {
             FREQUENTLY ASKED QUESTIONS
           </span>
           <h2 className="mt-4 font-display text-3xl font-extrabold tracking-tight text-[#10243A] sm:text-4xl lg:text-[2.6rem] lg:leading-[1.15]">
-            Questions About CareBridge?
+            Questions About Clinivana?
           </h2>
         </div>
 

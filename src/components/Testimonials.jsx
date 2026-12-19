@@ -13,7 +13,7 @@ const TESTIMONIALS = [
     metric: '89% Post-Op Protocol Adherence',
     metricIcon: TrendingUp,
     quote:
-      'Before CareBridge, our surgical post-op follow-up rate was barely 45%. Patients would leave our surgical wards and we had little structured visibility until an emergency occurred. With automated care paths and prompt check-ins, patient retention exceeded 89% in three months. It has transformed surgical outcomes across our hospital.',
+      'Before Clinivana, our surgical post-op follow-up rate was barely 45%. Patients would leave our surgical wards and we had little structured visibility until an emergency occurred. With automated care paths and prompt check-ins, patient retention exceeded 89% in three months. It has transformed surgical outcomes across our hospital.',
   },
   {
     id: 'matron-amina-yusuf',
@@ -27,7 +27,7 @@ const TESTIMONIALS = [
     metric: '65% Reduction in Staff Admin Time',
     metricIcon: ShieldCheck,
     quote:
-      'Managing post-discharge patient queues manually used to overwhelm my nursing team. CareBridge gives us a single dashboard where every scheduled lab, medication milestone, and call is organized. We no longer lose patients between discharge and recovery.',
+      'Managing post-discharge patient queues manually used to overwhelm my nursing team. Clinivana gives us a single dashboard where every scheduled lab, medication milestone, and call is organized. We no longer lose patients between discharge and recovery.',
   },
   {
     id: 'dr-chinelo-eze',
@@ -41,7 +41,7 @@ const TESTIMONIALS = [
     metric: '4.2x Faster Clinical Intervention',
     metricIcon: Building2,
     quote:
-      'For hypertensive and diabetic patients, continuous follow-up is life-saving. CareBridge surfaces patients who miss follow-up readings early, allowing my team to intervene before acute complications develop. It brings tertiary-grade continuity to everyday clinical practice.',
+      'For hypertensive and diabetic patients, continuous follow-up is life-saving. Clinivana surfaces patients who miss follow-up readings early, allowing my team to intervene before acute complications develop. It brings tertiary-grade continuity to everyday clinical practice.',
   },
   {
     id: 'mr-tunde-adeleke',
@@ -55,7 +55,7 @@ const TESTIMONIALS = [
     metric: '100% Recovery Protocol Adherence',
     metricIcon: HeartHandshake,
     quote:
-      'Leaving the hospital after my procedure felt intimidating, but CareBridge kept me connected to my surgical care team. The WhatsApp-integrated follow-up reminders and scheduled doctor check-ins gave my family total peace of mind throughout my 90-day recovery.',
+      'Leaving the hospital after my procedure felt intimidating, but Clinivana kept me connected to my surgical care team. The WhatsApp-integrated follow-up reminders and scheduled doctor check-ins gave my family total peace of mind throughout my 90-day recovery.',
   },
 ]
 
@@ -72,14 +72,14 @@ export function Testimonials() {
         {/* Section Header */}
         <div className="mx-auto max-w-3xl text-center">
           <span className="inline-flex items-center gap-2 rounded-full bg-white border border-[#182B40]/10 px-3.5 py-1 text-xs font-bold tracking-wider text-[#3978E8] uppercase shadow-2xs">
-            VOICES OF CAREBRIDGE
+            VOICES OF CLINIVANA
           </span>
           <h2 className="mt-4 font-display text-3xl font-extrabold tracking-tight text-[#10243A] sm:text-4xl lg:text-[2.6rem] lg:leading-[1.15]">
             Trusted by Leading Nigerian Healthcare Providers & Recovering Patients.
           </h2>
           <p className="mt-4 text-lg leading-relaxed text-[#718096]">
             From tertiary surgical centres in Lagos and Abuja to chronic care clinics across Nigeria,
-            see how CareBridge bridges the post-consultation gap with continuous, human-led care.
+            see how Clinivana bridges the post-consultation gap with continuous, human-led care.
           </p>
         </div>
 
@@ -120,7 +120,7 @@ export function Testimonials() {
                         </picture>
                         <span
                           className="absolute bottom-0 right-0 h-4 w-4 rounded-full border-2 border-white bg-[#55C9B5]"
-                          title="Verified CareBridge Clinical User"
+                          title="Verified Clinivana Clinical User"
                         />
                       </div>
                       <div>

@@ -32,7 +32,7 @@ function PilotHowItWorksCard({ className = '' }) {
       className={`space-y-4 rounded-2xl border border-[#182B40]/10 bg-white p-6 shadow-xs ${className}`}
     >
       <h3 className="font-display text-base font-bold text-[#10243A]">
-        How the CareBridge Pilot Partnership Works
+        How the Clinivana Pilot Partnership Works
       </h3>
       <p className="text-sm leading-relaxed text-[#718096]">
         We work closely with participating clinics, hospitals, and community health teams
@@ -154,7 +154,7 @@ export function PilotSection() {
             </h2>
 
             <p className="mt-4 text-lg leading-relaxed text-[#718096]">
-              CareBridge is looking to collaborate with healthcare organizations interested in
+              Clinivana is looking to collaborate with healthcare organizations interested in
               testing better ways to coordinate patient follow-ups and improve continuity of care.
             </p>
 
@@ -176,7 +176,7 @@ export function PilotSection() {
                   </div>
 
                   <h3 className="mt-6 font-display text-2xl font-bold text-[#10243A]">
-                    Thank you for your interest in CareBridge. Our team will be in touch about
+                    Thank you for your interest in Clinivana. Our team will be in touch about
                     potential pilot opportunities.
                   </h3>
 

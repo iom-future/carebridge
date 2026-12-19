@@ -76,7 +76,7 @@ export function Navbar() {
         <a
           href="#top"
           className="group rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#3978E8] focus-visible:ring-offset-2"
-          aria-label="CareBridge — Better Care. Beyond the Hospital."
+          aria-label="Clinivana — Better Care. Beyond the Hospital."
         >
           <Logo variant="dark" />
         </a>

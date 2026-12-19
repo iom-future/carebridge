@@ -92,7 +92,7 @@ export function Hero() {
               />
               <img
                 src={`${import.meta.env.BASE_URL}images/hero-team.png`}
-                alt="Three CareBridge healthcare professionals — two physicians in white coats with stethoscopes and a care coordinator in scrubs holding a clipboard"
+                alt="Three Clinivana healthcare professionals — two physicians in white coats with stethoscopes and a care coordinator in scrubs holding a clipboard"
                 width={1200}
                 height={896}
                 fetchPriority="high"
@@ -106,7 +106,7 @@ export function Hero() {
         {/* Left Content Container */}
         <div className="relative z-20 mx-auto w-full max-w-7xl px-4 pt-8 sm:px-6 md:py-6 lg:py-12">
           <div className="grid grid-cols-1 items-center gap-6 md:gap-8 md:grid-cols-12">
-            {/* Left Column: CareBridge Hero Text & Left-Aligned Buttons */}
+            {/* Left Column: Clinivana Hero Text & Left-Aligned Buttons */}
             <div className="md:col-span-6 lg:col-span-5 xl:col-span-5">
               <h1 className="hero-animate relative font-display text-3xl sm:text-4xl md:text-[2.1rem] lg:text-[2.85rem] xl:text-[3.25rem] font-extrabold tracking-tight text-[#10243A] leading-[1.15] md:leading-[1.14]">
                 Healthcare Doesn&apos;t End at the Hospital Door.
@@ -114,7 +114,7 @@ export function Hero() {
 
               {/* Reduced size supporting text */}
               <p className="hero-animate mt-3 md:mt-3.5 lg:mt-4 max-w-xs md:max-w-sm lg:max-w-md text-xs leading-relaxed text-[#718096] lg:text-sm">
-                CareBridge helps healthcare teams stay connected to patients through intelligent
+                Clinivana helps healthcare teams stay connected to patients through intelligent
                 follow-ups, coordinated care, and earlier visibility into patients who may need
                 attention.
               </p>
@@ -125,7 +125,7 @@ export function Hero() {
                   href="#pilot"
                   className="inline-flex h-10 sm:h-11 lg:h-12 w-full sm:w-auto md:w-[165px] lg:w-[210px] xl:w-[235px] shrink-0 items-center justify-center rounded-full border border-transparent bg-[#3978E8] px-4 lg:px-6 text-xs sm:text-xs lg:text-sm font-bold text-white shadow-md shadow-[#3978E8]/25 transition-all duration-200 hover:bg-[#2C66D0] hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#3978E8] focus-visible:ring-offset-2 whitespace-nowrap"
                 >
-                  Partner With CareBridge
+                  Partner With Clinivana
                 </a>
 
                 <a
@@ -167,7 +167,7 @@ export function Hero() {
                 />
                 <img
                   src={`${import.meta.env.BASE_URL}images/hero-team.png`}
-                  alt="Three CareBridge healthcare professionals smiling warmly"
+                  alt="Three Clinivana healthcare professionals smiling warmly"
                   width={1200}
                   height={896}
                   fetchPriority="high"

@@ -37,7 +37,7 @@ export function FinalCta() {
                   href="#pilot"
                   className="group inline-flex items-center gap-2.5 rounded-xl bg-[#3978E8] px-7 py-4 text-base font-semibold text-white shadow-lg shadow-[#3978E8]/25 transition-all duration-200 hover:bg-[#2C66D0] hover:shadow-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#55C9B5] focus-visible:ring-offset-2 focus-visible:ring-offset-[#10243A]"
                 >
-                  <span>Partner With CareBridge</span>
+                  <span>Partner With Clinivana</span>
                   <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
                 </a>
               </div>

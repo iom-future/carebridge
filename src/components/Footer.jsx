@@ -6,7 +6,7 @@ const LEGAL_CONTENT = {
   privacy: {
     title: 'Privacy Policy Overview',
     body: [
-      'CareBridge is designed around responsible data stewardship, role-based access control, and patient privacy.',
+      'Clinivana is designed around responsible data stewardship, role-based access control, and patient privacy.',
       'Information submitted through the Pilot Programme interest form on this website is used exclusively to communicate with prospective healthcare partner organizations. Do not submit identifiable patient health information through this website.',
       'Before any clinical or operational deployment with a participating healthcare organization, specific data protection agreements, security controls, retention policies, and applicable regulatory requirements must be established and verified.',
     ],
@@ -14,8 +14,8 @@ const LEGAL_CONTENT = {
   terms: {
     title: 'Terms of Use Overview',
     body: [
-      'CareBridge is an AI-assisted healthcare coordination platform designed to support healthcare professionals in organizing patient follow-ups and care coordination.',
-      'CareBridge does not provide medical diagnosis, autonomous clinical decisions, or treatment recommendations. All clinical decisions remain the responsibility of qualified healthcare professionals.',
+      'Clinivana is an AI-assisted healthcare coordination platform designed to support healthcare professionals in organizing patient follow-ups and care coordination.',
+      'Clinivana does not provide medical diagnosis, autonomous clinical decisions, or treatment recommendations. All clinical decisions remain the responsibility of qualified healthcare professionals.',
       'All dashboard previews, patient timelines, and metrics displayed on this website represent non-identifiable illustrative sample data for demonstration purposes only.',
     ],
   },
@@ -89,7 +89,7 @@ export function Footer() {
                   href="#the-care-gap"
                   className="transition-colors hover:text-white focus:outline-none focus-visible:underline"
                 >
-                  About CareBridge
+                  About Clinivana
                 </a>
               </li>
               <li>
@@ -151,11 +151,11 @@ export function Footer() {
         <div className="mt-12 border-t border-white/10 pt-8">
           <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-center">
             <p className="max-w-2xl text-xs leading-relaxed text-white/65">
-              CareBridge is designed to support healthcare coordination and professional review. It
+              Clinivana is designed to support healthcare coordination and professional review. It
               does not replace qualified medical advice, diagnosis, or treatment.
             </p>
             <p className="text-xs text-white/60 shrink-0">
-              Copyright © CareBridge. All rights reserved.
+              Copyright © Clinivana. All rights reserved.
             </p>
           </div>
         </div>

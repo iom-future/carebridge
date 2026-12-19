@@ -65,7 +65,7 @@ export function App() {
         }
       })
 
-      // 3. Continuous CareBridge Intelligence Loop rotation
+      // 3. Continuous Clinivana Intelligence Loop rotation
       gsap.to('.loop-orbit-ring', {
         rotation: 360,
         transformOrigin: '50% 50%',
