@@ -3,7 +3,7 @@ import { Stethoscope, ShieldCheck, Cpu, HeartPulse, Activity, Network } from 'lu
 const TEAM_MEMBERS = [
   {
     id: 'oluwaseun-adeleke',
-    name: 'Dr. Oluwaseun Adeleke',
+    name: 'Dr. Collins Sunday',
     credentials: 'MBBS, MPH',
     role: 'Co-Founder & Chief Executive Officer',
     badge: 'Ex-LUTH · Digital Health',
